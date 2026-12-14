@@ -1,1 +1,2 @@
 npx lint-staged
+uv run pytest tests/unit -q
